@@ -1,0 +1,60 @@
+{
+  "project": {
+    "name": "GeoGenesis",
+    "slug": "ais-geogenesis",
+    "description": "<div align=\"center\">",
+    "category": "data-visualization",
+    "tags": [
+      "@angular/build",
+      "@angular/cli",
+      "@angular/common"
+    ],
+    "status": "shipped",
+    "aistudioUrl": ""
+  },
+  "tech": {
+    "framework": "angular",
+    "frameworkVersion": "^21.0.0",
+    "react": null,
+    "styling": "tailwind",
+    "stylingVersion": "latest",
+    "three": null,
+    "usesGeminiApi": false,
+    "geminiApiRole": "none",
+    "keyDependencies": [
+      "@angular/build",
+      "@angular/cli",
+      "@angular/common",
+      "@angular/compiler",
+      "@angular/compiler-cli",
+      "@angular/core",
+      "@angular/platform-browser",
+      "@tailwindcss/postcss",
+      "d3",
+      "rxjs",
+      "topojson-client"
+    ],
+    "hasBackend": false
+  },
+  "quality": {
+    "hasReadme": true,
+    "readmeIsCustom": true,
+    "hasDemoGif": true,
+    "hasScreenshots": true,
+    "screenshotCount": 3,
+    "hasFavicon": false,
+    "hasCustomPackageName": true,
+    "hasScaffoldCruft": false,
+    "buildVerified": false,
+    "lastVerifiedDate": null
+  },
+  "repo": {
+    "github": "https://github.com/AndrewVoirol/geogenesis.git",
+    "defaultBranch": "main"
+  },
+  "_meta": {
+    "generatedAt": "2026-08-07T02:03:57.631Z",
+    "generatedBy": "ais-fleet/generate-manifests",
+    "needsReview": []
+  }
+}

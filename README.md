@@ -2,9 +2,11 @@
 
 ![GeoGenesis — an interactive globe that unfolds into a flat map](screenshots/demo.gif)
 
-# GeoGenesis
+# GeoGenesis (Angular 21)
 
 An interactive D3 globe with a satisfying orthographic → equirectangular unfold animation. Drag to spin, click to flatten.
+
+> **Part of the [Cartography Featured Project](https://andrewvoirol.com/work/cartography) on [andrewvoirol.com](https://andrewvoirol.com) • [Live Interactive Lab](https://andrewvoirol.com/lab/geogenesis)**
 
 </div>
 
